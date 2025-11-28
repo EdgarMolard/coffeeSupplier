@@ -1,0 +1,31 @@
+{{>header}}
+<div class="container">
+    {{>nav}}
+    <h1>All coffees ({{coffees.length}})</h1>
+    <table class="table table-hover">
+        <thead>
+        <tr>
+            <th scope="col">Libelle</th>
+            <th scope="col">Pays</th>
+            <th scope="col">Torrefaction</th>
+            <th scope="col">Format</th>
+            <th scope="col"></th>
+        </tr>
+        </thead>
+        <tbody>
+        {{#coffees}}
+        <tr>
+            <th scope="row">{{libelle}}</th>
+            <td>{{pays}}</td>
+            <td>{{torrefaction}}</td>
+            <td>{{format}}</td>
+            <td><h4><span class="badge badge-info"><a class="text-light"
+                                                      href="/coffee-update/{{id}}">edit</a></span></h4></td>
+        </tr>
+        {{/coffees}}
+        </tbody>
+    </table>
+    <h4><a class="badge badge-success" href="/coffee-add">Add a new coffee</a></h4>
+
+</div>
+{{>footer}}
